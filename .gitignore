@@ -5,3 +5,5 @@ sdkconfig.old
 *.bin
 *.elf
 *.map
+build/
+sdkconfig.old
